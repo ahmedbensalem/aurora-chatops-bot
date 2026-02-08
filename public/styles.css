@@ -1,0 +1,155 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap");
+
+:root {
+  color-scheme: dark;
+  --bg: #0a1023;
+  --panel: #111a35;
+  --panel-2: #1d2b54;
+  --text: #f2f5ff;
+  --muted: #8ea4df;
+  --accent: #57d0ff;
+  --accent-2: #45f4ba;
+  --border: rgba(255, 255, 255, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 20% 20%, #1f2f65, var(--bg));
+  color: var(--text);
+  font-family: "Space Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 360px) 1fr;
+  gap: 16px;
+  padding: 20px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.panel {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.01));
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px;
+  backdrop-filter: blur(8px);
+}
+
+.intro h1 {
+  margin-top: 0;
+  font-size: 1.65rem;
+}
+
+.intro h2 {
+  margin-top: 22px;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.prompt-list {
+  display: grid;
+  gap: 8px;
+}
+
+.prompt {
+  text-align: left;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: rgba(69, 244, 186, 0.1);
+  color: var(--text);
+  padding: 10px;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.prompt:hover {
+  transform: translateY(-1px);
+}
+
+.sources {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--border);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.chat {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-height: calc(100vh - 40px);
+}
+
+.thread {
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.message {
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: rgba(17, 26, 53, 0.7);
+}
+
+.message header {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+
+.message pre {
+  margin: 0;
+  white-space: pre-wrap;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  line-height: 1.45;
+}
+
+.composer {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  font: inherit;
+}
+
+button[type="submit"] {
+  align-self: end;
+  background: linear-gradient(120deg, var(--accent), var(--accent-2));
+  color: #021225;
+  border: 0;
+  border-radius: 12px;
+  padding: 0 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .chat {
+    min-height: 72vh;
+  }
+}

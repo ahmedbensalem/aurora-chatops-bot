@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora ChatOps Bot</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel intro">
+        <h1>Aurora ChatOps Bot</h1>
+        <p>
+          Synthetic enterprise assistant for incident response, release safety, and executive updates.
+        </p>
+        <h2>Try prompts</h2>
+        <div class="prompt-list">
+          <button class="prompt">Our API p95 latency just spiked after deployment. What should we do first?</button>
+          <button class="prompt">Can I ship this release if canary errors are 2.1%?</button>
+          <button class="prompt">How do we message leadership on customer impact?</button>
+        </div>
+        <div class="sources" id="sourcesBox"></div>
+      </section>
+
+      <section class="panel chat">
+        <div id="thread" class="thread"></div>
+        <form id="chatForm" class="composer">
+          <textarea
+            id="messageInput"
+            name="message"
+            rows="3"
+            placeholder="Ask about incidents, release gates, cost, or stakeholder comms..."
+            required
+          ></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <template id="messageTemplate">
+      <article class="message">
+        <header>
+          <span class="role"></span>
+          <span class="meta"></span>
+        </header>
+        <pre class="content"></pre>
+      </article>
+    </template>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

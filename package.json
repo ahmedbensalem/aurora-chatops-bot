@@ -1,0 +1,11 @@
+{
+  "name": "aurora-chatops-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic enterprise ChatOps assistant with confidence scoring and source grounding.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node tests/engine.test.js"
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "runbook-101",
+    "title": "Incident Runbook: API Latency",
+    "domain": "sre",
+    "summary": "If p95 latency exceeds 450ms for 10 minutes, freeze deploys and shift 20% traffic to the stable region.",
+    "keywords": ["latency", "p95", "incident", "runbook", "traffic"]
+  },
+  {
+    "id": "policy-212",
+    "title": "Release Guardrails Policy",
+    "domain": "platform",
+    "summary": "Release pipelines require passing smoke tests, canary error rate below 1.5%, and rollback readiness checks.",
+    "keywords": ["release", "pipeline", "canary", "rollback", "smoke tests"]
+  },
+  {
+    "id": "finops-309",
+    "title": "FinOps Weekly Controls",
+    "domain": "operations",
+    "summary": "Investigate workloads with idle CPU above 35% and enforce rightsizing for non-production clusters.",
+    "keywords": ["finops", "cost", "idle", "rightsizing", "cluster"]
+  },
+  {
+    "id": "sec-007",
+    "title": "Security Escalation Matrix",
+    "domain": "security",
+    "summary": "Critical vulnerabilities in internet-facing services must be patched or mitigated within 24 hours.",
+    "keywords": ["security", "vulnerability", "critical", "patch", "mitigation"]
+  },
+  {
+    "id": "customer-701",
+    "title": "Executive Status Update Template",
+    "domain": "leadership",
+    "summary": "Status updates should include impact, mitigation, next milestones, and risk confidence with plain-language phrasing.",
+    "keywords": ["executive", "status", "communication", "milestones", "risk"]
+  }
+]
